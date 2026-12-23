@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cafe Order Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            ☕ Cafe Bliss
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#orders">Orders</a>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Welcome to Cafe Bliss</h1>
+
+            <p>
+                Fresh Coffee, Delicious Snacks
+                and Happy Moments!
+            </p>
+
+            <a href="#menu" class="order-btn">
+                Explore Menu
+            </a>
+        </div>
+
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+
+        <h2>Our Menu</h2>
+
+        <p class="subtitle">
+            Choose your favourite food and drinks
+        </p>
+
+        <div class="menu-container" id="menuContainer">
+            <!-- Menu items will be added using JavaScript -->
+        </div>
+
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+
+        <h2>Your Order</h2>
+
+        <div id="cartItems">
+            Your cart is empty.
+        </div>
+
+        <h3>Total: ₹<span id="totalAmount">0</span></h3>
+
+        <button id="checkoutBtn">
+            Proceed to Checkout
+        </button>
+
+    </section>
+
+    <!-- Customer Details -->
+    <section class="customer-section" id="customer-section">
+
+        <h2>Customer Details</h2>
+
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+        >
+
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Enter mobile number"
+        >
+
+        <input
+            type="email"
+            id="customerEmail"
+            placeholder="Enter email address"
+        >
+
+        <button id="placeOrderBtn">
+            Place Order
+        </button>
+        <div id="billReceipt"></div>
+        
+
+    </section>
+
+<!-- Order History Section -->
+
+<section class="orders-section" id="orders">
+
+    <h2>Order History</h2>
+
+    <p>View all previous customer orders</p>
+
+    <div id="orderHistory">
+        No orders yet.
+    </div>
+
+</section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Cafe Bliss | All Rights Reserved</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
